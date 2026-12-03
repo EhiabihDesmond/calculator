@@ -1,0 +1,24 @@
+.container{
+  display: grid;
+  width: 100%;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card{
+    background-color: #ffffff;
+    border-radius: 8px;
+    width: 100%;
+    color: white;
+    text-align: center;
+    font-size: 20px;
+    padding:50px 20px;
+}
+
+@media screen and (max-width: 320px) and (min-width: 280px){
+    .container{
+        grid-template-columns: repeat(1, 1fr);
+        gap: 12px;
+        background-color: #ffffff;
+    }
+}
